@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Doyin Elugbadebo
 
-### 💻 Machine Learning Engineer | ⚙️ DevOps & MLOps Expert | 🧠 AI Solutions Architect 
+### Data Scientist | AI Engineer |
 
-Welcome to my GitHub! I'm passionate about building production-ready applications with modern cloud-native tools, integrating robust CI/CD pipelines, and deploying machine learning models with real-world impact.
+Welcome to my GitHub! I'm passionate about building production-ready applications with modern cloud-native tools, integrating robust CI/CD pipelines and deploying machine learning models with real-world impact.
 
 ---
 
-### 🚀 What I'm Working On
+### What I'm Working On
 
 - 🧪 **ML & MLOps Projects**: Building end-to-end ML pipelines using FastAPI, MLflow, DVC, and Evidently
 - ☁️ **DevOps Tooling**: Automating deployments with GitHub Actions, CircleCI, Docker, Helm, and ArgoCD
@@ -31,16 +31,16 @@ Welcome to my GitHub! I'm passionate about building production-ready application
 
 ### 📘 Recent Projects & Guides
 
-- **🚀 Deploying ML Models to Hugging Face Spaces** using CircleCI  
-- **🔁 Two-Repo GitOps Workflow** with ArgoCD + Helm  
-- **🛠️ Optimized Docker Builds** for faster CI/CD pipelines  
-- **📦 Flask CRUD App** with MySQL, Docker Compose, and Test Automation  
+- ** Deploying ML Models to Hugging Face Spaces** using CircleCI  
+- ** Two-Repo GitOps Workflow** with ArgoCD + Helm  
+- ** Optimized Docker Builds** for faster CI/CD pipelines  
+- ** Flask CRUD App** with MySQL, Docker Compose, and Test Automation  
 
 👉 Check out my pinned repos below for examples!
 
 ---
 
-### 📫 Let's Connect
+### Let's Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/doyinelugbadebo)
 - 📝 [Substack](https://doyinelugbadebo.substack-link.com)
